@@ -9,7 +9,7 @@ friedrice@cs-workspace
 ───────────────────────────────────────────
 Role       : Computing Student (Computer Science)
 Languages  : Java · JavaScript · Python · C# · PHP · SQL
-Infra/Dev  : Docker · Git · VS Code · Visual Studio · Windows
+Infra/Dev  : Docker · Git · VS Code · Visual Studio · Windows · macOS
 Exploring  : TypeScript · React · C · C++ · Swift · Raspberry Pi · Emacs
 Contact    : qweewq67801@gmail.com
 ```
@@ -18,19 +18,14 @@ Contact    : qweewq67801@gmail.com
 
 ### `$ ls ./stack`
 
-<!-- 之後新增會的技術：直接在 i= 後面用逗號加上圖示代碼即可（每行滿 10 個會自動換行） -->
-<!-- 完整代碼表：https://github.com/tandpfun/skill-icons#icons-list -->
-
 <p>
   <img src="https://skillicons.dev/icons?i=java,js,py,cs,php,html,css,mysql&theme=dark&perline=10" alt="Languages & Databases" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,npm,pnpm,visualstudio,vscode,windows&theme=dark&perline=10" alt="Tools & Environments" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,npm,pnpm,visualstudio,vscode,windows,apple,linux&theme=dark&perline=10" alt="Tools & Environments" />
 </p>
 
 ### `$ ls ./learning-queue`
-
-<!-- 學會了就從這裡剪下代碼，貼到上面的 ./stack 裡，順便更新最上面的 yaml 區塊 -->
 
 <p>
   <img src="https://skillicons.dev/icons?i=c,cpp,ts,react,swift,raspberrypi,emacs&theme=dark&perline=10" alt="Learning Queue" />
